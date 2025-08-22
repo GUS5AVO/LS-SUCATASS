@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LS Comércio de Sucatas - Mais Contratos Todo Mês</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'metallic': '#2E2E2E',
+                        'metallic-light': '#404040',
+                        'metallic-dark': '#1a1a1a',
+                        'whatsapp': '#25D366',
+                        'whatsapp-dark': '#1da851',
+                        'industrial': '#3a3a3a',
+                        'steel': '#5a5a5a',
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.6s ease-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'scale-in': 'scaleIn 0.5s ease-out',
+                        'pulse-soft': 'pulseSoft 2s ease-in-out infinite',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        scaleIn: {
+                            '0%': { opacity: '0', transform: 'scale(0.95)' },
+                            '100%': { opacity: '1', transform: 'scale(1)' },
+                        },
+                        pulseSoft: {
+                            '0%, 100%': { transform: 'scale(1)' },
+                            '50%': { transform: 'scale(1.05)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                    },
+                    screens: {
+                        'xs': '375px',
+                        'sm': '640px',
+                        'md': '768px',
+                        'lg': '1024px',
+                        'xl': '1280px',
+                        '2xl': '1536px',
+                        '3xl': '1920px',
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                        '26': '6.5rem',
+                        '30': '7.5rem',
+                        '34': '8.5rem',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+        
+        .dark-mode-support {
+            background-color: white;
+            color: #2E2E2E;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            .dark-mode-support {
+                background-color: #0f0f0f;
+                color: #e5e5e5;
+            }
+        }
+
+        /* Responsive Typography */
+        .responsive-text-xs { font-size: clamp(0.75rem, 2vw, 0.875rem); }
+        .responsive-text-sm { font-size: clamp(0.875rem, 2.5vw, 1rem); }
+        .responsive-text-base { font-size: clamp(1rem, 3vw, 1.125rem); }
+        .responsive-text-lg { font-size: clamp(1.125rem, 3.5vw, 1.25rem); }
+        .responsive-text-xl { font-size: clamp(1.25rem, 4vw, 1.5rem); }
+        .responsive-text-2xl { font-size: clamp(1.5rem, 5vw, 1.875rem); }
+        .responsive-text-3xl { font-size: clamp(1.875rem, 6vw, 2.25rem); }
+        .responsive-text-4xl { font-size: clamp(2.25rem, 7vw, 3rem); }
+        .responsive-text-5xl { font-size: clamp(3rem, 8vw, 3.75rem); }
+        .responsive-text-6xl { font-size: clamp(3.75rem, 10vw, 4.5rem); }
+
+        /* Advanced Gradients */
+        .gradient-metallic {
+            background: linear-gradient(135deg, #2E2E2E 0%, #404040 50%, #2E2E2E 100%);
+        }
+        
+        .gradient-industrial {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 25%, #cbd5e1 50%, #94a3b8 75%, #64748b 100%);
+        }
+        
+        .gradient-whatsapp {
+            background: linear-gradient(135deg, #25D366 0%, #1da851 100%);
+        }
+
+        /* Glass Effect */
+        .glass-effect {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .glass-effect-dark {
+            backdrop-filter: blur(10px);
+            background: rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Advanced Shadows */
+        .shadow-industrial {
+            box-shadow: 0 10px 25px -5px rgba(46, 46, 46, 0.1), 0 10px 10px -5px rgba(46, 46, 46, 0.04);
+        }
+        
+        .shadow-metallic {
+            box-shadow: 0 20px 25px -5px rgba(46, 46, 46, 0.1), 0 10px 10px -5px rgba(46, 46, 46, 0.04);
+        }
+
+        /* Intersection Observer Animation Classes */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease-out;
+        }
+        
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .fade-in-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 0.8s ease-out;
+        }
+        
+        .fade-in-left.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        .fade-in-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.8s ease-out;
+        }
+        
+        .fade-in-right.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* Hover Effects */
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(46, 46, 46, 0.15);
+        }
+
+        /* Mobile Optimizations */
+        @media (max-width: 640px) {
+            .container-mobile {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+            
+            .text-mobile-center {
+                text-align: center;
+            }
+            
+            .flex-mobile-col {
+                flex-direction: column;
+            }
+        }
+
+        /* Performance Optimizations */
+        .will-change-transform {
+            will-change: transform;
+        }
+        
+        .will-change-opacity {
+            will-change: opacity;
+        }
+
+        /* Loading States */
+        .skeleton {
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+        
+        @keyframes loading {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+    </style>
+</head>
+<body class="dark-mode-support">
+    <!-- Hero Section -->
+    <section class="gradient-industrial dark:from-metallic-dark dark:to-metallic min-h-screen flex flex-col relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-10 left-10 w-32 h-32 bg-metallic rounded-full animate-float"></div>
+            <div class="absolute top-1/3 right-20 w-24 h-24 bg-steel rounded-lg rotate-45 animate-pulse-soft"></div>
+            <div class="absolute bottom-20 left-1/4 w-16 h-16 bg-whatsapp rounded-full animate-float" style="animation-delay: 1s;"></div>
+        </div>
+        
+        <!-- Header -->
+        <header class="w-full py-4 sm:py-6 px-4 sm:px-6 lg:px-8 relative z-10 fade-in-up">
+            <div class="max-w-7xl mx-auto flex justify-between items-center">
+                <div class="flex items-center hover-lift will-change-transform">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 gradient-metallic rounded-xl flex items-center justify-center text-white font-bold text-lg sm:text-xl shadow-industrial">
+                        LS
+                    </div>
+                    <span class="ml-3 text-metallic dark:text-white font-semibold responsive-text-lg">Comércio de Sucatas</span>
+                </div>
+            </div>
+        </header>
+        
+        <!-- Hero Content -->
+        <div class="flex-1 flex items-center px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-7xl mx-auto w-full">
+                <div class="text-center fade-in-up" style="animation-delay: 0.2s;">
+                    <h1 class="responsive-text-6xl font-black text-metallic dark:text-white mb-6 leading-tight">
+                        Como a LS pode fechar <span class="text-whatsapp">mais contratos de sucata</span> sem depender só de indicações
+                    </h1>
+                    <p class="responsive-text-2xl text-gray-600 dark:text-gray-300 mb-10 max-w-5xl mx-auto leading-relaxed">
+                        Ferramentas digitais já estão conectando compradores e vendedores de resíduos todos os dias. <strong>A LS pode entrar nesse jogo agora.</strong>
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                        <button onclick="openWhatsApp()" class="gradient-whatsapp hover:shadow-metallic text-white font-bold py-4 px-8 rounded-2xl responsive-text-xl flex items-center transition-all duration-300 transform hover:scale-105 shadow-lg hover-lift will-change-transform animate-pulse-soft">
+                            <svg class="w-6 h-6 mr-3" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.196"/>
+                            </svg>
+                            Quero ver como funciona
+                        </button>
+                        <p class="responsive-text-sm text-gray-500 dark:text-gray-400">
+                            ⚡ Resposta em até 5 minutos
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <div class="w-6 h-10 border-2 border-metallic dark:border-white rounded-full flex justify-center">
+                <div class="w-1 h-3 bg-metallic dark:bg-white rounded-full mt-2 animate-pulse"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção da Dor -->
+    <section class="bg-gradient-to-b from-gray-50 to-gray-100 dark:from-gray-800 dark:to-gray-900 py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-red-500/10 to-transparent"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="responsive-text-5xl font-black text-metallic dark:text-white mb-6">
+                    Por que a LS <span class="text-red-500">perde dinheiro</span> hoje?
+                </h2>
+                <div class="w-24 h-1 bg-red-500 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 max-w-5xl mx-auto">
+                <div class="fade-in-left hover-lift will-change-transform bg-white dark:bg-gray-800 p-6 lg:p-8 rounded-2xl shadow-industrial border border-red-100 dark:border-red-900/30">
+                    <div class="flex items-start space-x-5">
+                        <div class="w-14 h-14 bg-gradient-to-br from-red-500 to-red-600 rounded-2xl flex items-center justify-center flex-shrink-0 shadow-lg">
+                            <span class="text-white text-2xl">🚫</span>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="responsive-text-xl font-bold text-metallic dark:text-white mb-3">Invisível Online</h3>
+                            <p class="responsive-text-base text-gray-600 dark:text-gray-300 leading-relaxed">Não aparece no Google ou Instagram quando clientes procuram por sucata</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in-right hover-lift will-change-transform bg-white dark:bg-gray-800 p-6 lg:p-8 rounded-2xl shadow-industrial border border-red-100 dark:border-red-900/30" style="animation-delay: 0.1s;">
+                    <div class="flex items-start space-x-5">
+                        <div class="w-14 h-14 bg-gradient-to-br from-red-500 to-red-600 rounded-2xl flex items-center justify-center flex-shrink-0 shadow-lg">
+                            <span class="text-white text-2xl">🚫</span>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="responsive-text-xl font-bold text-metallic dark:text-white mb-3">Sem Novos Clientes</h3>
+                            <p class="responsive-text-base text-gray-600 dark:text-gray-300 leading-relaxed">Não capta novos clientes todo mês de forma consistente</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in-left hover-lift will-change-transform bg-white dark:bg-gray-800 p-6 lg:p-8 rounded-2xl shadow-industrial border border-red-100 dark:border-red-900/30" style="animation-delay: 0.2s;">
+                    <div class="flex items-start space-x-5">
+                        <div class="w-14 h-14 bg-gradient-to-br from-red-500 to-red-600 rounded-2xl flex items-center justify-center flex-shrink-0 shadow-lg">
+                            <span class="text-white text-2xl">🚫</span>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="responsive-text-xl font-bold text-metallic dark:text-white mb-3">Fora dos Marketplaces</h3>
+                            <p class="responsive-text-base text-gray-600 dark:text-gray-300 leading-relaxed">Não está nos Marketplaces de Resíduos onde acontecem as negociações</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in-right hover-lift will-change-transform bg-white dark:bg-gray-800 p-6 lg:p-8 rounded-2xl shadow-industrial border border-red-100 dark:border-red-900/30" style="animation-delay: 0.3s;">
+                    <div class="flex items-start space-x-5">
+                        <div class="w-14 h-14 bg-gradient-to-br from-red-500 to-red-600 rounded-2xl flex items-center justify-center flex-shrink-0 shadow-lg">
+                            <span class="text-white text-2xl">🚫</span>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="responsive-text-xl font-bold text-metallic dark:text-white mb-3">Dependência Total</h3>
+                            <p class="responsive-text-base text-gray-600 dark:text-gray-300 leading-relaxed">Receita depende só de rede de contatos e indicações</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção da Oportunidade -->
+    <section class="bg-gradient-to-b from-white to-gray-50 dark:from-gray-900 dark:to-gray-800 py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-1/4 right-10 w-40 h-40 bg-whatsapp rounded-full animate-float"></div>
+            <div class="absolute bottom-1/4 left-10 w-32 h-32 bg-green-400 rounded-lg rotate-12 animate-pulse-soft"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="responsive-text-5xl font-black text-metallic dark:text-white mb-6">
+                    Onde estão os clientes que a LS <span class="text-whatsapp">não está pegando?</span>
+                </h2>
+                <div class="w-24 h-1 bg-whatsapp mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-10">
+                <div class="fade-in-up hover-lift will-change-transform group">
+                    <div class="bg-white dark:bg-gray-800 p-8 lg:p-10 rounded-3xl shadow-industrial border-2 border-green-100 dark:border-green-900/30 h-full transition-all duration-300 group-hover:border-whatsapp">
+                        <div class="w-20 h-20 gradient-whatsapp rounded-3xl flex items-center justify-center mb-8 mx-auto shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-white text-4xl">✅</span>
+                        </div>
+                        <h3 class="responsive-text-2xl font-bold text-metallic dark:text-white mb-6 text-center">Marketplace de Resíduos</h3>
+                        <p class="responsive-text-base text-gray-600 dark:text-gray-300 text-center leading-relaxed">Leilão online e ofertas diárias onde compradores e vendedores se encontram</p>
+                    </div>
+                </div>
+                
+                <div class="fade-in-up hover-lift will-change-transform group" style="animation-delay: 0.1s;">
+                    <div class="bg-white dark:bg-gray-800 p-8 lg:p-10 rounded-3xl shadow-industrial border-2 border-green-100 dark:border-green-900/30 h-full transition-all duration-300 group-hover:border-whatsapp">
+                        <div class="w-20 h-20 gradient-whatsapp rounded-3xl flex items-center justify-center mb-8 mx-auto shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-white text-4xl">✅</span>
+                        </div>
+                        <h3 class="responsive-text-2xl font-bold text-metallic dark:text-white mb-6 text-center">Tráfego Pago</h3>
+                        <p class="responsive-text-base text-gray-600 dark:text-gray-300 text-center leading-relaxed">Leads diretos do Google e Instagram de pessoas procurando sucata</p>
+                    </div>
+                </div>
+                
+                <div class="fade-in-up hover-lift will-change-transform group" style="animation-delay: 0.2s;">
+                    <div class="bg-white dark:bg-gray-800 p-8 lg:p-10 rounded-3xl shadow-industrial border-2 border-green-100 dark:border-green-900/30 h-full transition-all duration-300 group-hover:border-whatsapp">
+                        <div class="w-20 h-20 gradient-whatsapp rounded-3xl flex items-center justify-center mb-8 mx-auto shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-white text-4xl">✅</span>
+                        </div>
+                        <h3 class="responsive-text-2xl font-bold text-metallic dark:text-white mb-6 text-center">Funil WhatsApp</h3>
+                        <p class="responsive-text-base text-gray-600 dark:text-gray-300 text-center leading-relaxed">Sistema que responde, capta e fecha negócios de forma rápida</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Planos -->
+    <section class="bg-gradient-to-b from-gray-50 to-white dark:from-gray-800 dark:to-gray-900 py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-20 left-20 w-64 h-64 bg-whatsapp rounded-full animate-float"></div>
+            <div class="absolute bottom-20 right-20 w-48 h-48 bg-metallic rounded-lg rotate-45 animate-pulse-soft"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="responsive-text-5xl font-black text-metallic dark:text-white mb-6">
+                    Planos de <span class="text-whatsapp">impacto</span> para LS Comércio de Sucatas
+                </h2>
+                <div class="w-24 h-1 bg-whatsapp mx-auto rounded-full mb-4"></div>
+                <p class="responsive-text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                    Escolha o plano ideal para transformar a LS em uma máquina de captar contratos
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-10">
+                <!-- Plano 1 -->
+                <div class="fade-in-up hover-lift will-change-transform group">
+                    <div class="bg-white dark:bg-gray-800 p-8 lg:p-10 rounded-3xl shadow-industrial border-2 border-metallic dark:border-gray-600 h-full transition-all duration-300 group-hover:border-whatsapp">
+                        <h3 class="responsive-text-2xl font-bold text-metallic dark:text-white mb-6 text-center">Teste de Impacto</h3>
+                        <div class="text-center mb-8">
+                            <span class="responsive-text-4xl font-black text-whatsapp">R$ 698</span>
+                            <span class="responsive-text-lg text-gray-600 dark:text-gray-300">/mês</span>
+                        </div>
+                        <ul class="space-y-4 mb-10">
+                            <li class="flex items-center">
+                                <span class="w-6 h-6 gradient-whatsapp rounded-full flex items-center justify-center mr-4 shadow-md">
+                                    <span class="text-white text-sm font-bold">✓</span>
+                                </span>
+                                <span class="responsive-text-base text-gray-700 dark:text-gray-300 font-medium">Meta Ads configurado</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="w-6 h-6 gradient-whatsapp rounded-full flex items-center justify-center mr-4 shadow-md">
+                                    <span class="text-white text-sm font-bold">✓</span>
+                                </span>
+                                <span class="responsive-text-base text-gray-700 dark:text-gray-300 font-medium">Ajuste de bio profissional</span>
+                            </li>
+                        </ul>
+                        <button onclick="openWhatsAppPlan('Teste de Impacto')" class="w-full gradient-whatsapp hover:shadow-metallic text-white font-bold py-4 px-6 rounded-2xl responsive-text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">
+                            Fechar esse plano → WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Plano 2 - DESTAQUE -->
+                <div class="fade-in-up hover-lift will-change-transform group relative" style="animation-delay: 0.1s;">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 z-20">
+                        <div class="gradient-whatsapp text-white px-6 py-2 rounded-full text-sm font-bold shadow-lg">
+                            MAIS POPULAR
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 p-8 lg:p-10 rounded-3xl shadow-metallic border-4 border-whatsapp h-full transform lg:scale-105 transition-all duration-300 group-hover:scale-110">
+                        <h3 class="responsive-text-2xl font-bold text-metallic dark:text-white mb-6 text-center pt-4">Escala Direta</h3>
+                        <div class="text-center mb-8">
+                            <span class="responsive-text-4xl font-black text-whatsapp">R$ 997</span>
+                            <span class="responsive-text-lg text-gray-600 dark:text-gray-300">/mês</span>
+                        </div>
+                        <ul class="space-y-4 mb-10">
+                            <li class="flex items-center">
+                                <span class="w-6 h-6 gradient-whatsapp rounded-full flex items-center justify-center mr-4 shadow-md">
+                                    <span class="text-white text-sm font-bold">✓</span>
+                                </span>
+                                <span class="responsive-text-base text-gray-700 dark:text-gray-300 font-medium">Meta Ads + Google Ads</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="w-6 h-6 gradient-whatsapp rounded-full flex items-center justify-center mr-4 shadow-md">
+                                    <span class="text-white text-sm font-bold">✓</span>
+                                </span>
+                                <span class="responsive-text-base text-gray-700 dark:text-gray-300 font-medium">Relatórios semanais</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="w-6 h-6 gradient-whatsapp rounded-full flex items-center justify-center mr-4 shadow-md">
+                                    <span class="text-white text-sm font-bold">✓</span>
+                                </span>
+                                <span class="responsive-text-base text-gray-700 dark:text-gray-300 font-medium">Criativos profissionais</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="w-6 h-6 gradient-whatsapp rounded-full flex items-center justify-center mr-4 shadow-md">
+                                    <span class="text-white text-sm font-bold">✓</span>
+                                </span>
+                                <span class="responsive-text-base text-gray-700 dark:text-gray-300 font-medium">Otimizações constantes</span>
+                            </li>
+                        </ul>
+                        <button onclick="openWhatsAppPlan('Escala Direta')" class="w-full gradient-whatsapp hover:shadow-metallic text-white font-bold py-4 px-6 rounded-2xl responsive-text-lg transition-all duration-300 transform hover:scale-105 shadow-lg animate-pulse-soft">
+                            Fechar esse plano → WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Plano 3 -->
+                <div class="fade-in-up hover-lift will-change-transform group" style="animation-delay: 0.2s;">
+                    <div class="bg-white dark:bg-gray-800 p-8 lg:p-10 rounded-3xl shadow-industrial border-2 border-metallic dark:border-gray-600 h-full transition-all duration-300 group-hover:border-whatsapp">
+                        <h3 class="responsive-text-2xl font-bold text-metallic dark:text-white mb-6 text-center">Expansão Total</h3>
+                        <div class="text-center mb-8">
+                            <span class="responsive-text-4xl font-black text-whatsapp">R$ 1.199</span>
+                            <span class="responsive-text-lg text-gray-600 dark:text-gray-300">/mês</span>
+                        </div>
+                        <ul class="space-y-4 mb-10">
+                            <li class="flex items-center">
+                                <span class="w-6 h-6 gradient-whatsapp rounded-full flex items-center justify-center mr-4 shadow-md">
+                                    <span class="text-white text-sm font-bold">✓</span>
+                                </span>
+                                <span class="responsive-text-base text-gray-700 dark:text-gray-300 font-medium">Tráfego avançado</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="w-6 h-6 gradient-whatsapp rounded-full flex items-center justify-center mr-4 shadow-md">
+                                    <span class="text-white text-sm font-bold">✓</span>
+                                </span>
+                                <span class="responsive-text-base text-gray-700 dark:text-gray-300 font-medium">Vídeos profissionais</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="w-6 h-6 gradient-whatsapp rounded-full flex items-center justify-center mr-4 shadow-md">
+                                    <span class="text-white text-sm font-bold">✓</span>
+                                </span>
+                                <span class="responsive-text-base text-gray-700 dark:text-gray-300 font-medium">Linktree personalizado</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="w-6 h-6 gradient-whatsapp rounded-full flex items-center justify-center mr-4 shadow-md">
+                                    <span class="text-white text-sm font-bold">✓</span>
+                                </span>
+                                <span class="responsive-text-base text-gray-700 dark:text-gray-300 font-medium">Landing Page casos</span>
+                            </li>
+                            <li class="flex items-center">
+                                <span class="w-6 h-6 gradient-whatsapp rounded-full flex items-center justify-center mr-4 shadow-md">
+                                    <span class="text-white text-sm font-bold">✓</span>
+                                </span>
+                                <span class="responsive-text-base text-gray-700 dark:text-gray-300 font-medium">Integração Marketplace</span>
+                            </li>
+                        </ul>
+                        <button onclick="openWhatsAppPlan('Expansão Total')" class="w-full gradient-whatsapp hover:shadow-metallic text-white font-bold py-4 px-6 rounded-2xl responsive-text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">
+                            Fechar esse plano → WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Prova/Autoridade -->
+    <section class="bg-gradient-to-b from-white to-gray-50 dark:from-gray-900 dark:to-gray-800 py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12 fade-in-up">
+                <blockquote class="responsive-text-3xl text-gray-700 dark:text-gray-300 mb-8 leading-relaxed font-medium italic">
+                    "Empresas que entram nesse modelo conseguem <span class="text-whatsapp font-bold">contratos semanais novos</span>. A diferença é estar visível no lugar certo."
+                </blockquote>
+            </div>
+            
+            <div class="fade-in-up" style="animation-delay: 0.2s;">
+                <div class="bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-800 dark:to-gray-700 p-8 lg:p-12 rounded-3xl shadow-industrial border border-gray-200 dark:border-gray-600">
+                    <div class="flex flex-col lg:flex-row items-center gap-8">
+                        <div class="w-32 h-32 lg:w-40 lg:h-40 gradient-metallic rounded-3xl flex items-center justify-center shadow-lg hover:scale-110 transition-transform duration-300">
+                            <span class="text-white text-5xl lg:text-6xl">🏭</span>
+                        </div>
+                        <div class="flex-1 text-center lg:text-left">
+                            <h3 class="responsive-text-2xl font-bold text-metallic dark:text-white mb-4">Case real em breve</h3>
+                            <p class="responsive-text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
+                                Cliente satisfeito da indústria de sucatas que já está colhendo os resultados com nossa metodologia
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chamada Final -->
+    <section class="gradient-metallic py-20 sm:py-24 lg:py-32 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 left-10 w-40 h-40 bg-whatsapp rounded-full animate-float"></div>
+            <div class="absolute bottom-10 right-10 w-32 h-32 bg-white rounded-lg rotate-45 animate-pulse-soft"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-gradient-to-br from-whatsapp/20 to-transparent rounded-full animate-float" style="animation-delay: 1s;"></div>
+        </div>
+        
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <div class="fade-in-up">
+                <h2 class="responsive-text-6xl font-black text-white mb-8 leading-tight">
+                    Pronto para fechar <span class="text-whatsapp">mais negócios de sucata?</span>
+                </h2>
+                <p class="responsive-text-2xl text-gray-300 mb-12 max-w-4xl mx-auto leading-relaxed">
+                    Bora bater um papo rápido, <strong>sem custo</strong>, só pra te mostrar como isso gera contrato já no <span class="text-whatsapp font-bold">1º mês</span>.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center items-center mb-8">
+                    <button onclick="openWhatsAppFinal()" class="gradient-whatsapp hover:shadow-2xl text-white font-bold py-6 px-12 rounded-3xl responsive-text-2xl flex items-center transition-all duration-300 transform hover:scale-110 shadow-2xl animate-pulse-soft will-change-transform">
+                        <svg class="w-8 h-8 mr-4" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.196"/>
+                        </svg>
+                        Falar com a GM no WhatsApp
+                    </button>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center items-center text-gray-300">
+                    <div class="flex items-center">
+                        <span class="text-whatsapp text-xl mr-2">⚡</span>
+                        <span class="responsive-text-base">Resposta em até 5 minutos</span>
+                    </div>
+                    <div class="flex items-center">
+                        <span class="text-whatsapp text-xl mr-2">🎯</span>
+                        <span class="responsive-text-base">Sem compromisso</span>
+                    </div>
+                    <div class="flex items-center">
+                        <span class="text-whatsapp text-xl mr-2">💡</span>
+                        <span class="responsive-text-base">Consultoria gratuita</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Performance optimizations
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        
+        // Dark mode support with smooth transitions
+        function initDarkMode() {
+            if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.classList.add('dark');
+            }
+            window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+                document.body.style.transition = 'background-color 0.3s ease, color 0.3s ease';
+                if (event.matches) {
+                    document.documentElement.classList.add('dark');
+                } else {
+                    document.documentElement.classList.remove('dark');
+                }
+            });
+        }
+
+        // Advanced Intersection Observer for animations
+        class AnimationObserver {
+            constructor() {
+                this.observerOptions = {
+                    root: null,
+                    rootMargin: '-10% 0px -10% 0px',
+                    threshold: [0, 0.1, 0.25, 0.5, 0.75, 1]
+                };
+                
+                this.init();
+            }
+            
+            init() {
+                if (!prefersReducedMotion.matches) {
+                    this.setupIntersectionObserver();
+                    this.setupScrollEffects();
+                } else {
+                    // Show all elements immediately if motion is reduced
+                    document.querySelectorAll('.fade-in-up, .fade-in-left, .fade-in-right').forEach(el => {
+                        el.classList.add('visible');
+                    });
+                }
+            }
+            
+            setupIntersectionObserver() {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const delay = entry.target.dataset.delay || 0;
+                            setTimeout(() => {
+                                entry.target.classList.add('visible');
+                                
+                                // Add stagger effect for grouped elements
+                                const siblings = entry.target.parentElement.children;
+                                Array.from(siblings).forEach((sibling, index) => {
+                                    if (sibling !== entry.target && sibling.classList.contains('fade-in-up')) {
+                                        setTimeout(() => {
+                                            sibling.classList.add('visible');
+                                        }, index * 100);
+                                    }
+                                });
+                            }, delay);
+                            
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, this.observerOptions);
+                
+                // Observe all animation elements
+                document.querySelectorAll('.fade-in-up, .fade-in-left, .fade-in-right').forEach(el => {
+                    observer.observe(el);
+                });
+            }
+            
+            setupScrollEffects() {
+                let ticking = false;
+                
+                const updateScrollEffects = () => {
+                    const scrollY = window.pageYOffset;
+                    const windowHeight = window.innerHeight;
+                    
+                    // Parallax background elements
+                    document.querySelectorAll('.animate-float').forEach((el, index) => {
+                        const speed = 0.5 + (index * 0.1);
+                        const yPos = -(scrollY * speed);
+                        el.style.transform = `translateY(${yPos}px) ${el.style.transform.includes('rotate') ? el.style.transform.match(/rotate\([^)]*\)/)[0] : ''}`;
+                    });
+                    
+                    ticking = false;
+                };
+                
+                const requestScrollUpdate = () => {
+                    if (!ticking) {
+                        requestAnimationFrame(updateScrollEffects);
+                        ticking = true;
+                    }
+                };
+                
+                window.addEventListener('scroll', requestScrollUpdate, { passive: true });
+            }
+        }
+
+        // Advanced Button Interaction Handler
+        class ButtonInteractionHandler {
+            constructor() {
+                this.init();
+            }
+            
+            init() {
+                this.setupButtonEffects();
+                this.setupHoverSounds();
+            }
+            
+            setupButtonEffects() {
+                document.querySelectorAll('button').forEach(button => {
+                    // Add ripple effect on click
+                    button.addEventListener('click', (e) => {
+                        if (!prefersReducedMotion.matches) {
+                            this.createRippleEffect(e);
+                        }
+                    });
+                    
+                    // Add micro-interactions on hover
+                    button.addEventListener('mouseenter', () => {
+                        if (!prefersReducedMotion.matches) {
+                            button.style.transform = 'translateY(-2px) scale(1.02)';
+                        }
+                    });
+                    
+                    button.addEventListener('mouseleave', () => {
+                        button.style.transform = '';
+                    });
+                });
+            }
+            
+            createRippleEffect(event) {
+                const button = event.currentTarget;
+                const rect = button.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = event.clientX - rect.left - size / 2;
+                const y = event.clientY - rect.top - size / 2;
+                
+                const ripple = document.createElement('div');
+                ripple.style.cssText = `
+                    position: absolute;
+                    border-radius: 50%;
+                    background: rgba(255, 255, 255, 0.3);
+                    width: ${size}px;
+                    height: ${size}px;
+                    left: ${x}px;
+                    top: ${y}px;
+                    transform: scale(0);
+                    animation: ripple 0.6s ease-out;
+                    pointer-events: none;
+                `;
+                
+                button.style.position = 'relative';
+                button.style.overflow = 'hidden';
+                button.appendChild(ripple);
+                
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            }
+            
+            setupHoverSounds() {
+                // Audio context for subtle UI sounds (if user interacts)
+                let audioContext;
+                const initAudio = () => {
+                    if (!audioContext) {
+                        audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                    }
+                };
+                
+                document.addEventListener('click', initAudio, { once: true });
+            }
+        }
+
+        // WhatsApp Integration with Analytics
+        class WhatsAppIntegration {
+            constructor() {
+                this.phoneNumber = '5547996889735'; // LS Comércio de Sucatas WhatsApp
+                this.init();
+            }
+            
+            init() {
+                this.trackInteractions();
+            }
+            
+            openWhatsApp(message = null, source = 'general') {
+                const defaultMessage = "Olá! Vim pela landing page e quero saber como a LS pode fechar mais contratos de sucata. Pode me explicar como funciona?";
+                const finalMessage = message || defaultMessage;
+                const whatsappUrl = `https://wa.me/${this.phoneNumber}?text=${encodeURIComponent(finalMessage)}`;
+                
+                // Track the interaction
+                this.trackEvent('whatsapp_click', { source, message: finalMessage });
+                
+                // Add visual feedback
+                this.showClickFeedback();
+                
+                // Open WhatsApp
+                window.open(whatsappUrl, '_blank');
+            }
+            
+            openWhatsAppPlan(planName) {
+                const message = `Olá! Tenho interesse no plano "${planName}" para a LS Comércio de Sucatas. Pode me dar mais detalhes?`;
+                this.openWhatsApp(message, `plan_${planName.toLowerCase().replace(/\s+/g, '_')}`);
+            }
+            
+            openWhatsAppFinal() {
+                const message = "Olá! Quero agendar um papo rápido para entender como posso fechar mais negócios de sucata já no 1º mês. Quando podemos conversar?";
+                this.openWhatsApp(message, 'final_cta');
+            }
+            
+            trackEvent(eventName, data = {}) {
+                // Console log for debugging (replace with actual analytics)
+                console.log(`Event: ${eventName}`, data);
+                
+                // You can integrate with Google Analytics, Facebook Pixel, etc.
+                if (typeof gtag !== 'undefined') {
+                    gtag('event', eventName, data);
+                }
+            }
+            
+            trackInteractions() {
+                // Track scroll depth
+                let maxScroll = 0;
+                window.addEventListener('scroll', () => {
+                    const scrollPercent = Math.round((window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100);
+                    if (scrollPercent > maxScroll) {
+                        maxScroll = scrollPercent;
+                        if (maxScroll % 25 === 0) { // Track every 25%
+                            this.trackEvent('scroll_depth', { percent: maxScroll });
+                        }
+                    }
+                }, { passive: true });
+                
+                // Track time on page
+                const startTime = Date.now();
+                window.addEventListener('beforeunload', () => {
+                    const timeSpent = Math.round((Date.now() - startTime) / 1000);
+                    this.trackEvent('time_on_page', { seconds: timeSpent });
+                });
+            }
+            
+            showClickFeedback() {
+                if (!prefersReducedMotion.matches) {
+                    // Create a temporary feedback element
+                    const feedback = document.createElement('div');
+                    feedback.textContent = '✓ Redirecionando para WhatsApp...';
+                    feedback.style.cssText = `
+                        position: fixed;
+                        top: 20px;
+                        right: 20px;
+                        background: #25D366;
+                        color: white;
+                        padding: 12px 20px;
+                        border-radius: 8px;
+                        font-weight: bold;
+                        z-index: 10000;
+                        animation: slideInRight 0.3s ease-out;
+                        box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+                    `;
+                    
+                    document.body.appendChild(feedback);
+                    
+                    setTimeout(() => {
+                        feedback.style.animation = 'slideOutRight 0.3s ease-in forwards';
+                        setTimeout(() => feedback.remove(), 300);
+                    }, 2000);
+                }
+            }
+        }
+
+        // Responsive Image Loading
+        class ResponsiveImageLoader {
+            constructor() {
+                this.init();
+            }
+            
+            init() {
+                this.setupLazyLoading();
+            }
+            
+            setupLazyLoading() {
+                const imageObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            if (img.dataset.src) {
+                                img.src = img.dataset.src;
+                                img.classList.remove('skeleton');
+                                img.classList.add('fade-in');
+                                imageObserver.unobserve(img);
+                            }
+                        }
+                    });
+                });
+                
+                document.querySelectorAll('img[data-src]').forEach(img => {
+                    img.classList.add('skeleton');
+                    imageObserver.observe(img);
+                });
+            }
+        }
+
+        // Performance Monitor
+        class PerformanceMonitor {
+            constructor() {
+                this.init();
+            }
+            
+            init() {
+                // Monitor Core Web Vitals
+                this.measureWebVitals();
+                // Add loading indicator
+                this.setupLoadingIndicator();
+            }
+            
+            measureWebVitals() {
+                // Measure First Contentful Paint
+                if ('PerformanceObserver' in window) {
+                    const observer = new PerformanceObserver((list) => {
+                        list.getEntries().forEach((entry) => {
+                            console.log(`Performance: ${entry.name} - ${entry.value}ms`);
+                        });
+                    });
+                    
+                    observer.observe({ entryTypes: ['paint', 'largest-contentful-paint'] });
+                }
+            }
+            
+            setupLoadingIndicator() {
+                // Add a subtle loading bar at the top
+                const loadingBar = document.createElement('div');
+                loadingBar.style.cssText = `
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 0%;
+                    height: 3px;
+                    background: linear-gradient(90deg, #25D366, #1da851);
+                    z-index: 10000;
+                    transition: width 0.3s ease;
+                `;
+                
+                document.body.appendChild(loadingBar);
+                
+                // Simulate loading progress
+                let progress = 0;
+                const interval = setInterval(() => {
+                    progress += Math.random() * 30;
+                    if (progress >= 100) {
+                        progress = 100;
+                        clearInterval(interval);
+                        setTimeout(() => {
+                            loadingBar.style.opacity = '0';
+                            setTimeout(() => loadingBar.remove(), 300);
+                        }, 500);
+                    }
+                    loadingBar.style.width = `${Math.min(progress, 90)}%`;
+                }, 200);
+                
+                window.addEventListener('load', () => {
+                    progress = 100;
+                    loadingBar.style.width = '100%';
+                });
+            }
+        }
+
+        // Initialize all components when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize dark mode
+            initDarkMode();
+            
+            // Initialize all components
+            const animationObserver = new AnimationObserver();
+            const buttonHandler = new ButtonInteractionHandler();
+            const whatsappIntegration = new WhatsAppIntegration();
+            const imageLoader = new ResponsiveImageLoader();
+            const performanceMonitor = new PerformanceMonitor();
+            
+            // Make WhatsApp functions globally available
+            window.openWhatsApp = () => whatsappIntegration.openWhatsApp();
+            window.openWhatsAppPlan = (planName) => whatsappIntegration.openWhatsAppPlan(planName);
+            window.openWhatsAppFinal = () => whatsappIntegration.openWhatsAppFinal();
+            
+            // Smooth scroll enhancement
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            // Add custom animations for CSS
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes ripple {
+                    to { transform: scale(4); opacity: 0; }
+                }
+                @keyframes slideInRight {
+                    from { transform: translateX(100%); opacity: 0; }
+                    to { transform: translateX(0); opacity: 1; }
+                }
+                @keyframes slideOutRight {
+                    from { transform: translateX(0); opacity: 1; }
+                    to { transform: translateX(100%); opacity: 0; }
+                }
+                @keyframes fadeIn {
+                    from { opacity: 0; }
+                    to { opacity: 1; }
+                }
+                .fade-in { animation: fadeIn 0.5s ease-out; }
+            `;
+            document.head.appendChild(style);
+        });
+
+        // Handle resize events efficiently
+        let resizeTimeout;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimeout);
+            resizeTimeout = setTimeout(() => {
+                // Recalculate any size-dependent elements
+                document.body.style.setProperty('--vh', `${window.innerHeight * 0.01}px`);
+            }, 250);
+        }, { passive: true });
+
+        // Set initial viewport height for mobile
+        document.body.style.setProperty('--vh', `${window.innerHeight * 0.01}px`);
+    </script>
+</body>
+</html>
